@@ -1,4 +1,7 @@
 ![](https://avatars2.githubusercontent.com/u/27832595?s=400&u=8741dd2280e6399ff42cbdb4cbea6ee9c3e82c5e&v=4)
+
+* Informações Básicas
+
 Muito Prazer a todos !!
 
 Sou um dos integrantes do Grupo, meu nome é Leonardo Pedro Lopes, possuo 21 anos de idade, atualmente curso Ciência da Computação na Faculdade Presbiteriana Mackenzie.
