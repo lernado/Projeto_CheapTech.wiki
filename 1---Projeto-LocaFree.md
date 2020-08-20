@@ -1,6 +1,4 @@
-# Projeto LocaFree
-
-## Ideais de Empresa
+# Ideais de Empresa
 Nós da TechCheap somos uma empresa de pouca trajetória no mercado mas com muita força de vontade para mudar, transformar e reinventar;
 Buscamos o útil e agradável, qualidade e desempenho com custo baixo, buscando a tecnologia ao lado da economia, nossa forma de manter a empresa é simples!
 Trabalhamos com desenvolvimento de Softwares que sejam comuns para varias empresas, mas para cada clientes fazemos a personalização desejada.
@@ -12,15 +10,15 @@ Simples, ajudamos a empresa e nós !!
 
 Utilizamos um conceito de economia, trabalhando com seu dinheiro em ativos, bolsa, minicontratos e volatilidade de CriptoMoedas, asseguramos seu dinheiro de volta por um contrato de seguros, alem de trabalharmos com os melhores operadores já encontrados no mercado e com uma grande consultoria da empresa Berkshire Hathaway controlada pelo maior investidor do mundo Warren Buffett.
 
-## Estrategia de mercado do Projeto
+# Estrategia de mercado do Projeto
 
 Nesse projeto, estamos trabalhando com um software de locação, com base em dados e analises preditivas do mercado o cenário futuro ocorrerá um grande aumento no cenário de investidores de forma exponencial, fazendo com que as pessoas deixem de possuir carros com o otimismo de investimento. então a locação sera de longe um bom cenário a se investir por conta das gerações futuras não terem interesse de possuir carros.
 
-## LocaFree - Presencial
+# LocaFree - Presencial
 
 Nosso projeto busca foco e objetividade ao atendimento do cliente, nossos pilares é sempre o foco ao cliente e dando o máximo de recurso que atende a essa ponta, cliente satisfeito é a prioridade, disponibilizamos times terceiros para atuar em postos de locação com gestão de performance e indicadores de satisfação do cliente. 
 
-## LocaFree - Online
+# LocaFree - Online
 
 Em conjunto disponibilizamos também o projeto de software altamente inovador do mercado, onde o atendimento desde o inicio até o final (Primeiros passos, Obrigação Contratual até envio do produto a domicilio ou destino desejado).
 
