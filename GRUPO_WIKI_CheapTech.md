@@ -7,7 +7,7 @@ Meu nome é Leonardo Pedro Lopes, possuo 21 anos de idade, atualmente curso Ciê
 
 * Trabalho
 
-Minha jornada trabalhista começou em um estagio no dia 04/06/2018, entrei no Itau-Unibanco no setor de logística de numerário (Trabalhávamos com a logística de 4Bi por mês de todos os valores em custódia de nossas agencias e também todos o transito de valores dos nossos clientes (IBBAs e Varejos))
+Minha jornada trabalhista começou em um estagio no dia 04/06/2018, entrei no Itau-Unibanco no setor de logística de numerário (Trabalhávamos com a logística de 4Bi por mês de todos os valores em custódia de nossas agencias e o transito de valores dos nossos clientes (IBBAs e Varejos))
 Mais especificamente trabalhava na coordenação de Clientes PJs, com gestão de contratos para clientes assim possibilitando uma intermediação para que o logista recebesse esse carro forte em sua loja e tivesse um local para retirar os valores e fazer o deposito em um banco :D.
 
 Nessa Coordenação atuei muito com Excel, então comecei a "Programar" em VBA executando automações operacionais pois era uma área com pouca tecnologia e muitas pessoas batucando processos sem perguntar se poderia melhorar ou ganhar tempo, fui contratado e minha missão era essa !
