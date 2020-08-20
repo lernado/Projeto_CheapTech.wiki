@@ -27,18 +27,18 @@ Em conjunto disponibilizamos também o projeto de software altamente inovador do
 Disponibilizando:
 
 *Área do Cliente 
-     1. Atendimento Online ao cliente por chatbot de forma segura e rápida por aprendizado de maquina. (Clientes).
-     2. Areá para ligar ao cliente de nossas centrais (Clientes).
-     3. Consultar planos contratados.
-     4. Quais carros estão disponíveis.
-     5. cotação de valores.
-     6. Entre outras funções.
+1. Atendimento Online ao cliente por chatbot de forma segura e rápida por aprendizado de maquina. (Clientes).
+2. Areá para ligar ao cliente de nossas centrais (Clientes).
+3. Consultar planos contratados.
+4. Quais carros estão disponíveis.
+5. cotação de valores.
+6. Entre outras funções.
 
 *Acesso Interno 
-     1. DashBoards de nossos postos de atendimento buscando saber reações de clientes e entendendo oq podemos melhorar (Interno).
-     2. Disponibilizando consultoria de investimento para seu dinheiro tudo na mesma plataforma.
-     3. Balanço geral da empresa
-     4. Desempenho no atendimento dos funcionários
-     5. Dentro da empresa tambem disponibilizamos consultores que encontram oportunidades em sua empresa
-     6. Entre outras funções
+1. DashBoards de nossos postos de atendimento buscando saber reações de clientes e entendendo oq podemos melhorar (Interno).
+2. Disponibilizando consultoria de investimento para seu dinheiro tudo na mesma plataforma.
+3. Balanço geral da empresa
+4. Desempenho no atendimento dos funcionários
+5. Dentro da empresa tambem disponibilizamos consultores que encontram oportunidades em sua empresa
+6. Entre outras funções
 
