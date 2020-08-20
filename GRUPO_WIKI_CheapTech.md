@@ -4,6 +4,7 @@ Muito Prazer a todos !!
 Sou um dos integrantes do Grupo, meu nome é Leonardo Pedro Lopes, possuo 21 anos de idade, atualmente curso Ciência da Computação na Faculdade Presbiteriana Mackenzie.
 
 * Trabalho
+
 Minha jornada trabalhista começou em um estagio no dia 04/06/2018, entrei no Itau-Unibanco no setor de logística de numerário (Trabalhávamos com a logística de 4Bi por mês de todos os valores em custódia de nossas agencias e tambem todos o transito de valores dos nossos clientes (IBBAs e Varejos))
 Mais especificamente trabalhava na coordenação de Clientes PJs, com gestão de contratos para clientes assim possibilitando uma intermediação para que o logista recebesse esse carro forte em sua loja e tivesse um local para retirar os valores e fazer o deposito em um banco :D.
 
@@ -24,9 +25,9 @@ Mas queria ir de fato para Tecnologia do Banco, então, acabei sendo efetivado n
 5. Gosto muito de ler livros de auto-ajuda. 
 
 * Competências
- - Trabalhar bem em equipe
- - Atitude de Dono
- - Pacote Office avançado
- - VBA e VBS avançado
- - Python Intermediário
- - Conceitos de Cloud Básico/Intermediário
+1. Trabalhar bem em equipe
+2. Atitude de Dono
+3. Pacote Office avançado
+4. VBA e VBS avançado
+5. Python Intermediário
+6. Conceitos de Cloud Básico/Intermediário
