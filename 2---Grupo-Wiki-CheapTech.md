@@ -1,6 +1,6 @@
 ![](https://avatars2.githubusercontent.com/u/27832595?s=400&u=8741dd2280e6399ff42cbdb4cbea6ee9c3e82c5e&v=4)
 
-* Informações Básicas
+# Informações Básicas
 
 Muito Prazer a todos !!
 * Meu nome é Leonardo Pedro Lopes, 
@@ -9,7 +9,7 @@ Muito Prazer a todos !!
 * Tia - 31720528
 
 
-* Trabalho
+# Trabalho
 
 Minha jornada trabalhista começou em um estagio no dia 04/06/2018, entrei no Itau-Unibanco no setor de logística de numerário (Trabalhávamos com a logística de 4Bi por mês de todos os valores em custódia de nossas agencias e o transito de valores dos nossos clientes (IBBAs e Varejos))
 Mais especificamente trabalhava na coordenação de Clientes PJs, com gestão de contratos para clientes assim possibilitando uma intermediação para que o logista recebesse esse carro forte em sua loja e tivesse um local para retirar os valores e fazer o deposito em um banco :D.
@@ -23,14 +23,14 @@ Lá alem de automações que atuava para o setor todo, já virando referencia no
 
 Mas queria ir de fato para Tecnologia do Banco, então, acabei sendo efetivado na Batalha de Dados, um Datathon único institucional, onde pegamos um problema de Advanced Analytics de qualquer área que possua dados e fazemos acontecer selecionando pessoas do banco em times multidisciplinares para atuarem juntos com a resolução do problema, uma semana de muito red bull e pizza, A melhor ideia de modelo Vence !! Euuu trabalho na parte de infraestrutura da Batalha de Dados,fazendo toda tratativa de Criptografia das bases que a área de negócios nos disponibiliza e provendo um ambiente em cloud para os nossos batalheiros com VMs Windows, linux e 3 Clusters, 2 Workers e Nó Master, maquinas parrudas, disponibilizando em seu cinto de utensílios Alteryx, jupyter, R, Tableau, Hue, Power BI e um pacote office para apresentações de negócio e técnicas com cientistas de dados.
 
-* Hobbies
+# Hobbies
 1. Possuo duas lojas online.
 2. Gosto muito de finanças.
 3. Aportes mensais na Bolsa de Valores.
 4. Colecionador de tênis, somos chamados de SneakerHead.
 5. Gosto muito de ler livros de auto-ajuda. 
 
-* Competências
+# Competências
 1. Trabalhar bem em equipe
 2. Atitude de Dono
 3. Pacote Office avançado
