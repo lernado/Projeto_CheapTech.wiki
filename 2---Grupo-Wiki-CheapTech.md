@@ -7,6 +7,7 @@ Muito Prazer a todos !!
 * possuo 21 anos de idade, 
 * atualmente curso Ciência da Computação na Faculdade Presbiteriana Mackenzie.
 * Tia - 31720528
+* Analista Junior em ciência de dados no Banco Itau-Unibanco 
 
 
 # Trabalho
