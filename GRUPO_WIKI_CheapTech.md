@@ -3,8 +3,7 @@
 * Informações Básicas
 
 Muito Prazer a todos !!
-
-Sou um dos integrantes do Grupo, meu nome é Leonardo Pedro Lopes, possuo 21 anos de idade, atualmente curso Ciência da Computação na Faculdade Presbiteriana Mackenzie.
+Meu nome é Leonardo Pedro Lopes, possuo 21 anos de idade, atualmente curso Ciência da Computação na Faculdade Presbiteriana Mackenzie.
 
 * Trabalho
 
